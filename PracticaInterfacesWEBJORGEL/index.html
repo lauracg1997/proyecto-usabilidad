@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Urban Vibes Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap 5  -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <!--  mi hoja de estilo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="main-header">
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container">
+
+      <!-- Logo -->
+      <a class="navbar-brand" href="#hero">
+        <img src="./img/logo.png" alt="Urban Vibes Store" style="height:40px;">
+      </a>
+
+      <!-- ICONOS derecha -->
+      <div class="d-flex ms-auto order-lg-last align-items-center">
+        <a href="#collection" class="nav-icon-link d-none d-sm-inline-flex">
+          <i class="bi bi-bag" aria-hidden="true"></i>
+          <span class="visually-hidden">Ir a productos</span>
+        </a>
+        <a href="#newsletter" class="nav-icon-link d-none d-sm-inline-flex">
+          <i class="bi bi-envelope" aria-hidden="true"></i>
+          <span class="visually-hidden">Ir al boletín de novedades</span>
+        </a>
+
+        <!-- Hamburguesa -->
+        <button class="navbar-toggler ms-2" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Abrir menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <!-- Menú -->
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#hero">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Quiénes somos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#categories">Categorías</a></li>
+          <li class="nav-item"><a class="nav-link" href="#collection">Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#blog">Blog / Lookbook</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contacto</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO / INICIO -->
+<section id="hero" class="py-5 position-relative" aria-labelledby="hero-title">
+  <div class="hero-bg-static">
+    <div class="container">
+
+      <!-- Texto principal -->
+      <div class="row align-items-center mb-4">
+        <div class="col-12 text-center">
+          <p class="text-uppercase fw-semibold text-warning mb-2">
+            New Season · Urban Style
+          </p>
+          <h1 id="hero-title" class="fw-bold mb-3">
+            Streetwear que encaja con tu estilo
+          </h1>
+
+          <a href="#categories" class="btn btn-warning text-white me-3 mb-2">
+            Ver colección
+          </a>
+        </div>
+      </div>
+
+      <!-- BENEFICIOS -->
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="h-100 p-4 hero-feature-box">
+            <div class="mb-3">
+              <img src="img/Envios1.webp" alt="Envío rápido" style="height:40px;">
+            </div>
+            <h2 class="fw-bold mb-1 fs-5">
+              Envío rápido 24/48h
+            </h2>
+            <p class="mb-0">
+              Recibe tus prendas urban en tiempo récord.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="h-100 p-4 hero-feature-box">
+            <div class="mb-3">
+              <img src="img/calidad.jpg" alt="Alta calidad" style="height:40px;">
+            </div>
+            <h2 class="fw-bold mb-1 fs-5">
+              Calidad seleccionada
+            </h2>
+            <p class="mb-0">
+              Ropa cómoda, resistente y con mucho rollo.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="h-100 p-4 hero-feature-box">
+            <div class="mb-3">
+              <img src="img/devoluciones.png" alt="Devoluciones sencillas" style="height:40px;">
+            </div>
+            <h2 class="fw-bold mb-1 fs-5">
+              30 días para cambiar
+            </h2>
+            <p class="mb-0">
+              Compra sin miedo, cambia talla o modelo fácil.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- QUIÉNES SOMOS -->
+<section id="about" class="py-5" aria-labelledby="about-title">
+  <div class="container">
+    <div class="row gy-4 align-items-center justify-content-center">
+      <div class="col-lg-8 text-center">
+        <h2 id="about-title" class="fw-bold mb-3">Quiénes somos</h2>
+        <p>
+          Urban Vibes Store nace para quienes viven la ciudad a su manera. Seleccionamos prendas
+          cómodas, versátiles y con personalidad, pensando en estilo y durabilidad.
+        </p>
+        <p class="mb-3">
+          Colecciones limitadas y atención al detalle, confeccionadas con materiales seleccionados.
+        </p>
+
+        <div class="row g-4 align-items-stretch justify-content-center mt-4">
+          <div class="col-md-4 col-sm-6">
+            <div class="p-4 bg-white border rounded-0 h-100 d-flex flex-column align-items-center">
+              <i class="bi bi-award d-block mb-3" style="font-size:2.5rem;color:var(--brand)" aria-hidden="true"></i>
+              <h3 class="fw-bold mb-2 text-center fs-6">Calidad</h3>
+              <p class="small text-muted text-center">Seleccionamos cada prenda con cuidado.</p>
+            </div>
+          </div>
+          <div class="col-md-4 col-sm-6">
+            <div class="p-4 bg-white border rounded-0 h-100 d-flex flex-column align-items-center">
+              <i class="bi bi-recycle d-block mb-3" style="font-size:2.5rem;color:var(--brand)" aria-hidden="true"></i>
+              <h3 class="fw-bold mb-2 text-center fs-6">Sostenible</h3>
+              <p class="small text-muted text-center">Comprometidos con el medio ambiente.</p>
+            </div>
+          </div>
+          <div class="col-md-4 col-sm-6">
+            <div class="p-4 bg-white border rounded-0 h-100 d-flex flex-column align-items-center">
+              <i class="bi bi-truck d-block mb-3" style="font-size:2.5rem;color:var(--brand)" aria-hidden="true"></i>
+              <h3 class="fw-bold mb-2 text-center fs-6">Envío 24/48h</h3>
+              <p class="small text-muted text-center">Envíos rápidos y confiables.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORÍAS (PRODUCTOS por tipo) -->
+<section id="categories" class="py-5" aria-labelledby="categories-title">
+  <div class="container">
+    <div class="text-center mb-4">
+      <p class="text-uppercase fw-semibold text-warning mb-1">Categorías</p>
+      <h2 id="categories-title" class="fw-bold">
+        Descubre tu estilo
+      </h2>
+    </div>
+
+    <div class="row gy-4" role="list" aria-label="Categorías de productos">
+      <!-- Mujer -->
+      <div class="col-lg-4 col-md-6">
+        <article class="h-100 bg-white border" aria-labelledby="cat-woman-title">
+          <div class="position-relative">
+            <img src="./img/vestidos.webp" alt="Moda mujer urbana" class="img-fluid w-100">
+          </div>
+          <div class="p-3 d-flex align-items-center">
+            <div class="me-3">
+              <img src="./img/vestidos2.webp" alt="" style="height:40px;" aria-hidden="true">
+            </div>
+            <div>
+              <h3 id="cat-woman-title" class="mb-1 h5">
+                <a href="#collection" class="text-decoration-none text-dark">
+                  Mujer
+                </a>
+              </h3>
+              <p class="text-muted mb-0">Vestidos, tops y más.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Hombre -->
+      <div class="col-lg-4 col-md-6">
+        <article class="h-100 bg-white border" aria-labelledby="cat-man-title">
+          <div class="position-relative">
+            <img src="./img/sudaderacapucha.webp" alt="Moda hombre urbana" class="img-fluid w-100">
+          </div>
+          <div class="p-3 d-flex align-items-center">
+            <div class="me-3">
+              <img src="./img/sudadera.jpg" alt="" style="height:40px;" aria-hidden="true">
+            </div>
+            <div>
+              <h3 id="cat-man-title" class="mb-1 h5">
+                <a href="#collection" class="text-decoration-none text-dark">
+                  Hombre
+                </a>
+              </h3>
+              <p class="text-muted mb-0">Camisetas, sudaderas, jeans.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Sneakers -->
+      <div class="col-lg-4 col-md-6">
+        <article class="h-100 bg-white border" aria-labelledby="cat-sneakers-title">
+          <div class="position-relative">
+            <img src="./img/sneakers.webp" alt="Sneakers urbanas" class="img-fluid w-100">
+          </div>
+          <div class="p-3 d-flex align-items-center">
+            <div class="me-3">
+              <img src="./img/sneakers2.webp" alt="" style="height:40px;" aria-hidden="true">
+            </div>
+            <div>
+              <h3 id="cat-sneakers-title" class="mb-1 h5">
+                <a href="#collection" class="text-decoration-none text-dark">
+                  Sneakers
+                </a>
+              </h3>
+              <p class="text-muted mb-0">Zapatillas para el día a día.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Accesorios -->
+      <div class="col-lg-4 col-md-6">
+        <article class="h-100 bg-white border" aria-labelledby="cat-accessories-title">
+          <div class="position-relative">
+            <img src="./img/accesorios1.jpg" alt="Accesorios urbanos" class="img-fluid w-100">
+          </div>
+          <div class="p-3 d-flex align-items-center">
+            <div class="me-3">
+              <img src="./img/accesorios.jpg" alt="" style="height:40px;" aria-hidden="true">
+            </div>
+            <div>
+              <h3 id="cat-accessories-title" class="mb-1 h5">
+                <a href="#collection" class="text-decoration-none text-dark">
+                  Accesorios
+                </a>
+              </h3>
+              <p class="text-muted mb-0">Gorras, mochilas, cinturones.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Colección Premium -->
+      <div class="col-lg-4 col-md-6">
+        <article class="h-100 bg-white border" aria-labelledby="cat-premium-title">
+          <div class="position-relative">
+            <img src="./img/premium.webp" alt="Colección premium" class="img-fluid w-100">
+          </div>
+          <div class="p-3 d-flex align-items-center">
+            <div class="me-3">
+              <img src="./img/premium.jfif" alt="" style="height:40px;" aria-hidden="true">
+            </div>
+            <div>
+              <h3 id="cat-premium-title" class="mb-1 h5">
+                <a href="#collection" class="text-decoration-none text-dark">
+                  Colección Premium
+                </a>
+              </h3>
+              <p class="text-muted mb-0">Ediciones limitadas.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Rebajas -->
+      <div class="col-lg-4 col-md-6">
+        <article class="h-100 bg-white border" aria-labelledby="cat-sale-title">
+          <div class="position-relative">
+            <img src="./img/rebajas.webp" alt="Rebajas de temporada" class="img-fluid w-100">
+          </div>
+          <div class="p-3 d-flex align-items-center">
+            <div class="me-3">
+              <img src="./img/devoluciones.png" alt="" style="height:40px;" aria-hidden="true">
+            </div>
+            <div>
+              <h3 id="cat-sale-title" class="mb-1 h5">
+                <a href="#collection" class="text-decoration-none text-dark">
+                  Rebajas
+                </a>
+              </h3>
+              <p class="text-muted mb-0">Últimas tallas y descuentos.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- Botón ver todas las categorías -->
+    <div class="text-center mt-4">
+      <a href="#hero-products" class="btn btn-warning text-white">
+        Ver todos los productos
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Carrusel 6 productos fullscreen -->
+<section id="hero-products"
+         class="vh-100 d-flex align-items-center position-relative overflow-hidden"
+         aria-labelledby="hero-products-title">
+  <h2 id="hero-products-title" class="visually-hidden">Productos destacados Urban Vibes</h2>
+
+  <!-- Contenedor del carrusel -->
+  <div class="products-carousel-container"
+       role="region"
+       aria-roledescription="carrusel"
+       aria-label="Carrusel de productos destacados Urban Vibes">
+
+    <!-- Controles (radios) -->
+    <input type="radio" name="product-slide" id="p1" checked
+           aria-label="Producto 1 de 6: Camiseta oversize Midnight">
+    <input type="radio" name="product-slide" id="p2"
+           aria-label="Producto 2 de 6: Sudadera con capucha Urban Vibes">
+    <input type="radio" name="product-slide" id="p3"
+           aria-label="Producto 3 de 6: Jeans slim fit Downtown">
+    <input type="radio" name="product-slide" id="p4"
+           aria-label="Producto 4 de 6: Chaqueta bomber Skyline">
+    <input type="radio" name="product-slide" id="p5"
+           aria-label="Producto 5 de 6: Vestido midi City Lights">
+    <input type="radio" name="product-slide" id="p6"
+           aria-label="Producto 6 de 6: Sneakers blancas Rush">
+
+    <!-- Slides -->
+    <div class="products-carousel">
+      <div class="product-slide slide-1" aria-hidden="false">
+        <img src="./img/oversize.avif" alt="Camiseta oversize Midnight color negro">
+        <div class="product-overlay">
+          <h3>Camiseta oversize "Midnight"</h3>
+          <p>29,99 €</p>
+          <a href="#" class="btn-product-hero">Añadir a carrito</a>
+        </div>
+      </div>
+
+      <div class="product-slide slide-2" aria-hidden="true">
+        <img src="./img/sudaderacapucha.webp" alt="Sudadera con capucha Urban Vibes color gris">
+        <div class="product-overlay">
+          <h3>Sudadera con capucha "Urban Vibes"</h3>
+          <p>49,99 €</p>
+          <a href="#" class="btn-product-hero">Añadir a carrito</a>
+        </div>
+      </div>
+
+      <div class="product-slide slide-3" aria-hidden="true">
+        <img src="./img/sudadera.jpg" alt="Jeans slim fit Downtown color azul">
+        <div class="product-overlay">
+          <h3>Jeans slim fit "Downtown"</h3>
+          <p>39,99 €</p>
+          <a href="#" class="btn-product-hero">Añadir a carrito</a>
+        </div>
+      </div>
+
+      <div class="product-slide slide-4" aria-hidden="true">
+        <img src="./img/chaqueta.avif" alt="Chaqueta bomber Skyline color verde">
+        <div class="product-overlay">
+          <h3>Chaqueta bomber "Skyline"</h3>
+          <p>69,99 €</p>
+          <a href="#" class="btn-product-hero">Añadir a carrito</a>
+        </div>
+      </div>
+
+      <div class="product-slide slide-5" aria-hidden="true">
+        <img src="./img/vestidos.webp" alt="Vestido midi City Lights color negro">
+        <div class="product-overlay">
+          <h3>Vestido midi "City Lights"</h3>
+          <p>45,99 €</p>
+          <a href="#" class="btn-product-hero">Añadir a carrito</a>
+        </div>
+      </div>
+
+      <div class="product-slide slide-6" aria-hidden="true">
+        <img src="./img/sneakers.webp" alt="Sneakers blancas Rush">
+        <div class="product-overlay">
+          <h3>Sneakers blancas "Rush"</h3>
+          <p>59,99 €</p>
+          <a href="#" class="btn-product-hero">Añadir a carrito</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Puntos de navegación -->
+    <div class="carousel-dots" role="group" aria-label="Seleccionar producto del carrusel">
+      <label for="p1" class="dot"><span class="visually-hidden">Ver producto 1</span></label>
+      <label for="p2" class="dot"><span class="visually-hidden">Ver producto 2</span></label>
+      <label for="p3" class="dot"><span class="visually-hidden">Ver producto 3</span></label>
+      <label for="p4" class="dot"><span class="visually-hidden">Ver producto 4</span></label>
+      <label for="p5" class="dot"><span class="visually-hidden">Ver producto 5</span></label>
+      <label for="p6" class="dot"><span class="visually-hidden">Ver producto 6</span></label>
+    </div>
+  </div>
+
+  <!-- Botón de pausa del carrusel (flotante y discreto) -->
+  <div class="carousel-pause-wrapper">
+    <button type="button"
+            class="carousel-pause-btn"
+            id="carousel-pause"
+            aria-pressed="false">
+      <span class="carousel-pause-icon">&#10074;&#10074;</span>
+      <span class="visually-hidden">Pausar carrusel de productos</span>
+    </button>
+  </div>
+
+</section>
+
+<!-- BLOG / LOOKBOOK (APARTADO EXTRA) -->
+<section id="blog" class="py-5 bg-light" aria-labelledby="blog-title">
+  <div class="container">
+    <div class="text-center mb-4">
+      <p class="text-uppercase fw-semibold text-warning mb-1">Blog · Lookbook</p>
+      <h2 id="blog-title" class="fw-bold">Inspírate con nuestros outfits</h2>
+    </div>
+
+    <!-- Artículos del blog -->
+    <div class="row gy-4">
+      <div class="col-md-4">
+        <article class="h-100 bg-white border" aria-labelledby="post-outfits-title">
+          <img src="./img/OUTFITS.jpg" alt="Look urbano con sudadera, jeans y sneakers" class="img-fluid w-100">
+          <div class="p-3">
+            <ul class="list-inline small text-muted mb-2" aria-label="Metadatos de la entrada">
+              <li class="list-inline-item">
+                <i class="bi bi-person" aria-hidden="true"></i>
+                <span class="blog-meta-accent">Urban Vibes</span>
+              </li>
+              <li class="list-inline-item">
+                <i class="bi bi-calendar" aria-hidden="true"></i>
+                <span class="blog-meta-accent">Marzo 10, 2026</span>
+              </li>
+            </ul>
+            <h3 id="post-outfits-title" class="mb-2 h5">
+              3 outfits urbanos para el día a día
+            </h3>
+            <p class="mb-3">
+              Combina sudaderas, jeans y sneakers para un look cómodo y con personalidad.
+            </p>
+            <div class="d-flex justify-content-between align-items-center blog-links-row">
+              <a href="#" class="blog-category-link">Streetwear</a>
+              <a href="#" class="blog-readmore-link">
+                Ver más <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-4">
+        <article class="h-100 bg-white border" aria-labelledby="post-colores-title">
+          <img src="./img/colores.jpg" alt="Prendas en colores de temporada" class="img-fluid w-100">
+          <div class="p-3">
+            <ul class="list-inline small text-muted mb-2" aria-label="Metadatos de la entrada">
+              <li class="list-inline-item">
+                <i class="bi bi-person" aria-hidden="true"></i>
+                <span class="blog-meta-accent">Urban Vibes</span>
+              </li>
+              <li class="list-inline-item">
+                <i class="bi bi-calendar" aria-hidden="true"></i>
+                <span class="blog-meta-accent">Febrero 25, 2026</span>
+              </li>
+            </ul>
+            <h3 id="post-colores-title" class="mb-2 h5">
+              Colores clave de esta temporada
+            </h3>
+            <p class="mb-3">
+              Descubre la paleta que está marcando tendencia en las calles de la ciudad.
+            </p>
+            <div class="d-flex justify-content-between align-items-center blog-links-row">
+              <a href="#" class="blog-category-link">Tendencias</a>
+              <a href="#" class="blog-readmore-link">
+                Ver más <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-4">
+        <article class="h-100 bg-white border" aria-labelledby="post-sneakers-title">
+          <img src="./img/cuidados-zapatos.jpg" alt="Limpieza de sneakers blancas" class="img-fluid w-100">
+          <div class="p-3">
+            <ul class="list-inline small text-muted mb-2" aria-label="Metadatos de la entrada">
+              <li class="list-inline-item">
+                <i class="bi bi-person" aria-hidden="true"></i>
+                <span class="blog-meta-accent">Urban Vibes</span>
+              </li>
+              <li class="list-inline-item">
+                <i class="bi bi-calendar" aria-hidden="true"></i>
+                <span class="blog-meta-accent">Enero 30, 2026</span>
+              </li>
+            </ul>
+            <h3 id="post-sneakers-title" class="mb-2 h5">
+              Cómo cuidar tus sneakers blancas
+            </h3>
+            <p class="mb-3">
+              Trucos sencillos para que tus zapatillas se vean siempre como nuevas.
+            </p>
+            <div class="d-flex justify-content-between align-items-center blog-links-row">
+              <a href="#" class="blog-category-link">Sneakers</a>
+              <a href="#" class="blog-readmore-link">
+                Ver más <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEÑAS DE CLIENTES -->
+<section id="testimonials" class="py-5 bg-white" aria-labelledby="testimonials-title">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="text-uppercase fw-semibold text-warning mb-1">Lo que dicen de nosotros</p>
+      <h2 id="testimonials-title" class="fw-bold">Reseñas de nuestros clientes</h2>
+    </div>
+
+    <!-- reseñas -->
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6">
+        <article class="testimonial-card p-5 bg-light border rounded-0">
+          <div class="d-flex align-items-center mb-3">
+            <div class="testimonial-avatar-icon me-3" style="width:50px; height:50px; background: linear-gradient(135deg, var(--brand) 0%, #4f2c21 100%); border-radius:50%; display:flex; align-items:center; justify-content:center;">
+              <i class="bi bi-person-fill" style="color:#ffffff; font-size:1.5rem;" aria-hidden="true"></i>
+            </div>
+            <div>
+              <h3 class="fw-bold mb-0 fs-6">María García</h3>
+              <p class="text-muted mb-0 small">Estudiante, Madrid</p>
+            </div>
+          </div>
+          <div class="rating mb-3" role="img" aria-label="Valoración 5 de 5">
+            <i class="bi bi-star-fill" style="color:#ffc107;" aria-hidden="true"></i>
+            <i class="bi bi-star-fill" style="color:#ffc107;" aria-hidden="true"></i>
+            <i class="bi bi-star-fill" style="color:#ffc107;" aria-hidden="true"></i>
+            <i class="bi bi-star-fill" style="color:#ffc107;" aria-hidden="true"></i>
+            <i class="bi bi-star-fill" style="color:#ffc107;" aria-hidden="true"></i>
+          </div>
+          <p class="mb-0">
+            "Descubrí Urban Vibes hace 3 meses y no puedo vivir sin sus prendas. La calidad es increíble y el envío llegó en solo 24h. ¡Totalmente recomendado!"
+          </p>
+        </article>
+      </div>
+
+      <!-- Testimonio 2 -->
+      <div class="col-lg-4 col-md-6">
+        <article class="testimonial-card p-5 bg-light border rounded-0">
+          <div class="d-flex align-items-center mb-3">
+            <div class="testimonial-avatar-icon me-3" style="width:50px; height:50px; background: linear-gradient(135deg, #4f2c21 0%, var(--brand) 100%); border-radius:50%; display:flex; align-items:center; justify-content:center;">
+              <i class="bi bi-person-fill" style="color:#ffffff; font-size:1.5rem;" aria-hidden="true"></i>
+            </div>
+            <div>
+              <h3 class="fw-bold mb-0 fs-6">Carlos López</h3>
+              <p class="text-muted mb-0 small">Diseñador, Barcelona</p>
+            </div>
+          </div>
+          <div class="rating mb-3" role="img" aria-label="Valoración 5 de 5">
+            <i class="bi bi-star-fill" style="color:#ffc107;" aria-hidden="true"></i>
+            <i class="bi bi-star-fill" style="color:#ffc107;" aria-hidden="true"></i>
+            <i class="bi bi-star-fill" style="color:#ffc107;" aria-hidden="true"></i>
+            <i class="bi bi-star-fill" style="color:#ffc107;" aria-hidden="true"></i>
+            <i class="bi bi-star-fill" style="color:#ffc107;" aria-hidden="true"></i>
+          </div>
+          <p class="mb-0">
+            "Como diseñador, valoro mucho los detalles. Urban Vibes tiene ese toque minimalista que buscaba. Las sudaderas son comodísimas y el estilo es perfecto."
+          </p>
+        </article>
+      </div>
+
+      <!-- Testimonio 3 -->
+      <div class="col-lg-4 col-md-6">
+        <article class="testimonial-card p-5 bg-light border rounded-0">
+          <div class="d-flex align-items-center mb-3">
+            <div class="testimonial-avatar-icon me-3" style="width:50px; height:50px; background: linear-gradient(135deg, var(--brand) 0%, #8b5a3c 100%); border-radius:50%; display:flex; align-items:center; justify-content:center;">
+              <i class="bi bi-person-fill" style="color:#ffffff; font-size:1.5rem;" aria-hidden="true"></i>
+            </div>
+            <div>
+              <h3 class="fw-bold mb-0 fs-6">Sofía Martínez</h3>
+              <p class="text-muted mb-0 small">Influencer, Sevilla</p>
+            </div>
+          </div>
+          <div class="rating mb-3" role="img" aria-label="Valoración 5 de 5">
+            <i class="bi bi-star-fill" style="color:#ffc107;" aria-hidden="true"></i>
+            <i class="bi bi-star-fill" style="color:#ffc107;" aria-hidden="true"></i>
+            <i class="bi bi-star-fill" style="color:#ffc107;" aria-hidden="true"></i>
+            <i class="bi bi-star-fill" style="color:#ffc107;" aria-hidden="true"></i>
+            <i class="bi bi-star-fill" style="color:#ffc107;" aria-hidden="true"></i>
+          </div>
+          <p class="mb-0">
+            "He comprado varias veces en Urban Vibes y siempre me sorprenden positivamente. La atención al cliente es excelente y las colecciones son muy actuales."
+          </p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section id="newsletter" class="py-5" aria-labelledby="newsletter-title">
+  <div class="container">
+    <div class="newsletter-container">
+      <div class="row gy-4 align-items-center">
+        <div class="col-lg-6">
+          <div>
+            <p class="newsletter-label">Novedades</p>
+            <h2 id="newsletter-title" class="fw-bold mb-3">Suscríbete y recibe descuentos exclusivos</h2>
+            <p class="text-muted">
+              Sé el primero en enterarte de lanzamientos, ediciones limitadas y promociones especiales directo en tu email.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <form class="d-flex flex-column gap-2" aria-describedby="newsletter-help">
+            <label for="newsletter-email" class="visually-hidden">
+              Correo electrónico para recibir novedades de Urban Vibes
+            </label>
+            <input id="newsletter-email"
+                   type="email"
+                   class="newsletter-input"
+                   name="newsletter-email"
+                   placeholder="tu@email.com"
+                   required>
+            <button type="submit" class="btn-newsletter">
+              Suscribirse a las novedades
+            </button>
+            <p id="newsletter-help" class="visually-hidden">
+              Usaremos tu correo electrónico solo para enviarte novedades, ofertas y lanzamientos de Urban Vibes. Puedes darte de baja en cualquier momento.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Formulario de contacto -->
+<section id="contact" class="py-5 bg-light" aria-labelledby="contact-title">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="text-uppercase fw-semibold text-warning mb-1">¿Tienes dudas?</p>
+      <h2 id="contact-title" class="fw-bold">Escríbenos</h2>
+      <p class="text-muted">Te responderemos lo antes posible.</p>
+    </div>
+
+    <div class="row gy-5 justify-content-center">
+      <div class="col-lg-6">
+        <div class="contact-form-box p-5 bg-white border rounded-0">
+          <form id="contactForm" aria-describedby="contact-help">
+            <div class="row gy-3 mb-3">
+              <div class="col-md-6">
+                <label for="name" class="form-label fw-bold mb-2">Nombre</label>
+                <input type="text"
+                       class="form-control contact-input"
+                       id="name"
+                       name="name"
+                       placeholder="Tu nombre"
+                       required>
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label fw-bold mb-2">Email</label>
+                <input type="email"
+                       class="form-control contact-input"
+                       id="email"
+                       name="email"
+                       placeholder="tu@email.com"
+                       required>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label for="subject" class="form-label fw-bold mb-2">Asunto</label>
+              <input type="text"
+                     class="form-control contact-input"
+                     id="subject"
+                     name="subject"
+                     placeholder="¿En qué te podemos ayudar?"
+                     required>
+            </div>
+
+            <div class="mb-4">
+              <label for="message" class="form-label fw-bold mb-2">Mensaje</label>
+              <textarea class="form-control contact-input"
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Cuéntanos..."
+                        required></textarea>
+            </div>
+
+            <p id="contact-help" class="visually-hidden">
+              Los datos que introduzcas en este formulario se utilizarán únicamente para responder a tu consulta.
+            </p>
+
+            <button type="submit" class="btn-submit w-100">
+              Enviar mensaje
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer py-5 text-light">
+  <div class="container">
+    <div class="row gy-4">
+      <!-- logo mas el texto-->
+      <div class="col-lg-3 col-md-6">
+        <img src="img/logo.png" alt="Urban Vibes Store" style="height:40px;" class="mb-3">
+        <p>
+          Urban Vibes Store es una tienda de moda urbana pensada para quienes viven la ciudad a su manera.
+        </p>
+        <p>
+          Diseños actuales, cómodos y con mucha personalidad.
+        </p>
+        <div class="footer-social">
+          <a href="#">
+            <i class="bi bi-facebook" aria-hidden="true"></i>
+            <span class="visually-hidden">Urban Vibes en Facebook</span>
+          </a>
+          <a href="#">
+            <i class="bi bi-twitter" aria-hidden="true"></i>
+            <span class="visually-hidden">Urban Vibes en Twitter</span>
+          </a>
+          <a href="#">
+            <i class="bi bi-pinterest" aria-hidden="true"></i>
+            <span class="visually-hidden">Urban Vibes en Pinterest</span>
+          </a>
+          <a href="#">
+            <i class="bi bi-instagram" aria-hidden="true"></i>
+            <span class="visually-hidden">Urban Vibes en Instagram</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Dirección -->
+      <div class="col-lg-3 col-md-6">
+        <h3 class="footer-title">Dirección y contacto</h3>
+        <ul class="list-unstyled footer-list">
+          <li>
+            <i class="bi bi-geo-alt-fill me-2" aria-hidden="true"></i>
+            Calle Mallen, Nervión
+          </li>
+          <li>
+            <i class="bi bi-telephone-fill me-2" aria-hidden="true"></i>
+            (+34) 600 000 000
+          </li>
+          <li>
+            <i class="bi bi-envelope-fill me-2" aria-hidden="true"></i>
+            <a href="mailto:info@urbanvibesstore.com">info@urbanvibesstore.com</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- enlaces -->
+      <div class="col-lg-3 col-md-6">
+        <h3 class="footer-title">Enlaces</h3>
+        <ul class="list-unstyled footer-list">
+          <li><a href="#hero">Inicio</a></li>
+          <li><a href="#about">Quiénes somos</a></li>
+          <li><a href="#categories">Categorías</a></li>
+          <li><a href="#collection">Productos</a></li>
+          <li><a href="#blog">Blog / Lookbook</a></li>
+        </ul>
+      </div>
+
+      <!-- Últimos posts -->
+      <div class="col-lg-3 col-md-6">
+        <h3 class="footer-title">Últimos posts</h3>
+
+        <div class="footer-post d-flex mb-3">
+          <img src="img/guia.webp" alt="Guía rápida de estilo urbano para esta temporada" class="footer-post-img me-3">
+          <div>
+            <a href="#" class="footer-post-title">
+              Guía rápida de estilo urbano para esta temporada
+            </a>
+            <div class="footer-post-meta">
+              <i class="bi bi-calendar3 me-1" aria-hidden="true"></i>
+              Marzo 5, 2026
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-post d-flex">
+          <img src="img/combinacioncolores.png" alt="Cómo combinar colores neutros y un toque de color" class="footer-post-img me-3">
+          <div>
+            <a href="#" class="footer-post-title">
+              Cómo combinar colores neutros y un toque de color
+            </a>
+            <div class="footer-post-meta">
+              <i class="bi bi-calendar3 me-1" aria-hidden="true"></i>
+              Febrero 18, 2026
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Línea inferior -->
+    <div class="border-top border-secondary mt-4 pt-3 d-flex flex-column flex-md-row justify-content-between align-items-center footer-bottom">
+      <p class="mb-2 mb-md-0">
+        © 2026 Urban Vibes Store. Sitio web de práctica educativa.
+      </p>
+      <ul class="list-inline mb-0">
+        <li class="list-inline-item"><a href="#blog">Blog / Lookbook</a></li>
+        <li class="list-inline-item"><a href="#collection">Productos</a></li>
+        <li class="list-inline-item"><a href="#contact">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- CARRUSEL con autoplay y botón de pausa -->
+<script>
+  let currentProduct = 1;
+  const totalProducts = 6;
+  let intervalId = null;
+  let isPaused = false; // estado accesible y de lógica
+
+  function updateSlides() {
+    for (let i = 1; i <= totalProducts; i++) {
+      const slide = document.querySelector('.slide-' + i);
+      if (slide) {
+        slide.setAttribute('aria-hidden', i === currentProduct ? 'false' : 'true');
+      }
+    }
+  }
+
+  function rotateProduct() {
+    currentProduct++;
+    if (currentProduct > totalProducts) {
+      currentProduct = 1;
+    }
+    const radio = document.getElementById('p' + currentProduct);
+    if (radio) {
+      radio.checked = true;
+    }
+    updateSlides();
+  }
+
+  function startCarousel() {
+    if (!intervalId && !isPaused) {
+      intervalId = setInterval(rotateProduct, 9000);
+    }
+  }
+
+  function stopCarousel() {
+    if (intervalId) {
+      clearInterval(intervalId);
+      intervalId = null;
+    }
+  }
+
+  // Estado inicial
+  updateSlides();
+  startCarousel();
+
+  // Botón pausa / reanudar
+  const pauseBtn = document.getElementById('carousel-pause');
+  if (pauseBtn) {
+    pauseBtn.setAttribute('aria-pressed', 'false');
+
+    pauseBtn.addEventListener('click', () => {
+      isPaused = !isPaused;
+      if (isPaused) {
+        stopCarousel();
+        pauseBtn.setAttribute('aria-pressed', 'true');
+        pauseBtn.textContent = 'Reanudar carrusel';
+      } else {
+        pauseBtn.setAttribute('aria-pressed', 'false');
+        pauseBtn.textContent = 'Pausar carrusel';
+        startCarousel();
+      }
+    });
+  }
+
+  // Actualizar aria-hidden si el usuario cambia de slide manualmente
+  const radios = document.querySelectorAll('input[name="product-slide"]');
+  radios.forEach((radio, index) => {
+    radio.addEventListener('change', () => {
+      currentProduct = index + 1;
+      updateSlides();
+    });
+  });
+</script>
+</body>
+</html>
